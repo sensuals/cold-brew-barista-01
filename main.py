@@ -2,7 +2,8 @@
 
 Writes one short home cold brew concentrate recipe to
 /output/entry.txt. The text is fixed, so every run in the
-no-network sandbox writes the same bytes.
+no-network sandbox writes the same bytes. The recipe is a
+1:5 concentrate, diluted 1:1 before drinking.
 """
 
 from pathlib import Path
